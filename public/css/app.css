@@ -633,3 +633,26 @@ a.stat-card:hover{box-shadow:var(--shadow)}
 }
 .admin-grid>*,.admin-two-col>*,.stat-grid>*{min-width:0}
 .banner .t{display:block}
+
+/* ---------- Ikon SVG & dialog konfirmasi ---------- */
+.icon{flex:none;vertical-align:-4px}
+.btn .icon,.admin-nav .icon,.bottom-nav .icon{vertical-align:0}
+.icon-btn{color:#333d52}
+.icon-btn:hover{color:var(--navy);background:#e7eefb}
+.store-btn .pin{display:grid;place-items:center}
+.search .icon{color:var(--muted)}
+.bottom-nav a{gap:3px}
+.stat-card .ic{color:var(--navy)}
+.shipping-notes b{display:flex;align-items:center;gap:7px}
+.shipping-notes .icon{color:var(--blue)}
+.remove{display:inline-flex;align-items:center;gap:5px}
+.modal[hidden]{display:none}
+.modal.on{display:grid;background:rgba(12,16,48,.55)}
+.confirm-box{width:min(430px,100%);text-align:center;padding:32px 28px}
+.confirm-ic{width:66px;height:66px;border-radius:50%;background:#fff0f0;color:var(--red);display:grid;place-items:center;margin:0 auto 16px}
+.confirm-box h2{margin:0 0 8px}
+.confirm-actions{display:flex;gap:12px;justify-content:center;margin-top:22px}
+.confirm-actions .btn{flex:1}
+button.is-loading{opacity:.75;pointer-events:none}
+button.is-loading::after{content:"";width:16px;height:16px;border:2.5px solid currentColor;border-top-color:transparent;border-radius:50%;display:inline-block;margin-left:9px;vertical-align:-3px;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}

@@ -3,9 +3,9 @@
         <span class="num">3</span><span>Voucher Saya</span>
     </a>
     <a href="{{ route('account') }}">
-        <span class="ic">🧾</span><span>Pesanan Saya</span>
+        <x-ui.icon name="receipt" size="28" /><span>Pesanan Saya</span>
     </a>
     <a href="{{ route('account') }}">
-        <span class="ic">📦</span><span>Lacak Pesanan</span>
+        <x-ui.icon name="package" size="28" /><span>Lacak Pesanan</span>
     </a>
 </div>

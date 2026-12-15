@@ -1,17 +1,17 @@
 <x-layouts.admin title="Dashboard">
     <div class="stat-grid">
-        <x-admin.stat-card icon="🛍️" label="Total Produk" :value="$stats['products']"
+        <x-admin.stat-card icon="bag" label="Total Produk" :value="$stats['products']"
                            :hint="$stats['activeProducts'].' aktif di toko'"
                            :href="route('admin.products.index')" />
-        <x-admin.stat-card icon="🏷️" label="Kategori" :value="$stats['categories']"
+        <x-admin.stat-card icon="tag" label="Kategori" :value="$stats['categories']"
                            :href="route('admin.categories.index')" />
-        <x-admin.stat-card icon="🧾" label="Total Pesanan" :value="$stats['orders']"
+        <x-admin.stat-card icon="receipt" label="Total Pesanan" :value="$stats['orders']"
                            :href="route('admin.orders.index')" />
-        <x-admin.stat-card icon="💰" label="Pendapatan" :value="\App\Support\Money::format($stats['revenue'])"
+        <x-admin.stat-card icon="wallet" label="Pendapatan" :value="\App\Support\Money::format($stats['revenue'])"
                            hint="di luar pesanan dibatalkan" />
-        <x-admin.stat-card icon="⚠️" label="Stok Menipis (≤10)" :value="$stats['lowStock']"
+        <x-admin.stat-card icon="alert" label="Stok Menipis (≤10)" :value="$stats['lowStock']"
                            :href="route('admin.products.index', ['status' => 'stok-menipis'])" />
-        <x-admin.stat-card icon="👥" label="Pengguna" :value="$stats['users']"
+        <x-admin.stat-card icon="users" label="Pengguna" :value="$stats['users']"
                            :hint="$stats['admins'].' administrator aktif'"
                            :href="route('admin.users.index')" />
     </div>

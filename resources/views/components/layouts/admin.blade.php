@@ -22,25 +22,25 @@
 
             <nav class="admin-nav" aria-label="Menu admin">
                 <a href="{{ route('admin.dashboard') }}" class="{{ request()->routeIs('admin.dashboard') ? 'on' : '' }}">
-                    <span>▦</span> Dashboard
+                    <x-ui.icon name="grid" size="20" /> Dashboard
                 </a>
                 <a href="{{ route('admin.products.index') }}" class="{{ request()->routeIs('admin.products.*') ? 'on' : '' }}">
-                    <span>🛍️</span> Produk
+                    <x-ui.icon name="bag" size="20" /> Produk
                 </a>
                 <a href="{{ route('admin.categories.index') }}" class="{{ request()->routeIs('admin.categories.*') ? 'on' : '' }}">
-                    <span>🏷️</span> Kategori
+                    <x-ui.icon name="tag" size="20" /> Kategori
                 </a>
                 <a href="{{ route('admin.orders.index') }}" class="{{ request()->routeIs('admin.orders.*') ? 'on' : '' }}">
-                    <span>🧾</span> Pesanan
+                    <x-ui.icon name="receipt" size="20" /> Pesanan
                 </a>
                 <a href="{{ route('admin.reports.sales') }}" class="{{ request()->routeIs('admin.reports.*') ? 'on' : '' }}">
-                    <span>📊</span> Laporan Penjualan
+                    <x-ui.icon name="chart" size="20" /> Laporan Penjualan
                 </a>
                 <a href="{{ route('admin.users.index') }}" class="{{ request()->routeIs('admin.users.*') ? 'on' : '' }}">
-                    <span>👥</span> Pengguna
+                    <x-ui.icon name="users" size="20" /> Pengguna
                 </a>
                 <a href="{{ route('home') }}">
-                    <span>🏠</span> Lihat Toko
+                    <x-ui.icon name="store" size="20" /> Lihat Toko
                 </a>
             </nav>
 
@@ -53,7 +53,7 @@
             </div>
             <form method="POST" action="{{ route('logout') }}">
                 @csrf
-                <button class="btn ghost block" type="submit">Keluar</button>
+                <button class="btn ghost block" type="submit"><x-ui.icon name="logout" size="18" /> Keluar</button>
             </form>
         </aside>
 
@@ -62,7 +62,7 @@
         <div class="admin-main">
             <header class="admin-topbar">
                 <button class="icon-btn admin-menu-btn" type="button" data-admin-menu
-                        aria-label="Buka menu admin" aria-expanded="false" aria-controls="adminSidebar">☰</button>
+                        aria-label="Buka menu admin" aria-expanded="false" aria-controls="adminSidebar"><x-ui.icon name="menu" /></button>
                 <h1>{{ $title }}</h1>
                 <span class="spacer"></span>
                 @if (request()->routeIs('admin.dashboard', 'admin.products.*'))
@@ -84,6 +84,7 @@
         </div>
     </div>
 
+    <x-ui.confirm-dialog />
     <div class="toast" id="toast" role="status" aria-live="polite"
          data-toast="{{ session('success') ?? session('error') ?? '' }}"></div>
     <script src="{{ asset('js/app.js') }}"></script>

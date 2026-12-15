@@ -34,7 +34,7 @@
                                           data-confirm="Hapus {{ $line['product']->name }} dari keranjang?">
                                         @csrf
                                         @method('DELETE')
-                                        <button class="remove" type="submit">🗑 Hapus</button>
+                                        <button class="remove" type="submit"><x-ui.icon name="trash" size="15" /> Hapus</button>
                                     </form>
                                 </div>
                             </div>

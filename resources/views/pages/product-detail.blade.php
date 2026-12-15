@@ -61,9 +61,9 @@
                 </form>
 
                 <div class="shipping-notes">
-                    <div><b>🚚 Pengiriman</b>Armada toko untuk material berat, same day di area tertentu.</div>
-                    <div><b>🔧 Instalasi</b>Teknisi bersertifikat dengan garansi pemasangan.</div>
-                    <div><b>🛡️ Garansi & Retur</b>Garansi resmi brand, retur 14 hari untuk cacat produksi.</div>
+                    <div><b><x-ui.icon name="truck" size="17" /> Pengiriman</b>Armada toko untuk material berat, same day di area tertentu.</div>
+                    <div><b><x-ui.icon name="wrench" size="17" /> Instalasi</b>Teknisi bersertifikat dengan garansi pemasangan.</div>
+                    <div><b><x-ui.icon name="shield" size="17" /> Garansi &amp; Retur</b>Garansi resmi brand, retur 14 hari untuk cacat produksi.</div>
                 </div>
             </div>
         </div>

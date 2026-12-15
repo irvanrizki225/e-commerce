@@ -14,10 +14,10 @@
                 <div class="row"><span>Member sejak</span><b>{{ $user->created_at->translatedFormat('d F Y') }}</b></div>
                 <div class="stack-sm mt-18">
                     @if ($user->is_admin)
-                        <a class="btn solid block" href="{{ route('admin.dashboard') }}">▦ Panel Admin</a>
+                        <a class="btn solid block" href="{{ route('admin.dashboard') }}"><x-ui.icon name="grid" size="18" /> Panel Admin</a>
                     @endif
-                    <a class="btn ghost block" href="{{ route('wishlist.index') }}">♡ Wishlist Saya</a>
-                    <a class="btn ghost block" href="{{ route('cart.index') }}">🛒 Keranjang Saya</a>
+                    <a class="btn ghost block" href="{{ route('wishlist.index') }}"><x-ui.icon name="heart" size="18" /> Wishlist Saya</a>
+                    <a class="btn ghost block" href="{{ route('cart.index') }}"><x-ui.icon name="cart" size="18" /> Keranjang Saya</a>
                     <form method="POST" action="{{ route('logout') }}">
                         @csrf
                         <button class="btn danger block" type="submit">Keluar</button>

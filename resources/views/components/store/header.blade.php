@@ -9,7 +9,7 @@
 
             <details class="store-menu">
                 <summary class="store-btn" aria-label="Pilih toko">
-                    <span class="pin">📍</span>
+                    <span class="pin"><x-ui.icon name="pin" size="20" /></span>
                     <span><small>Anda Belanja Di</small><b>{{ $currentStore }}</b></span>
                     <span aria-hidden="true">▾</span>
                 </summary>
@@ -19,7 +19,7 @@
                             @csrf
                             <input type="hidden" name="store" value="{{ $store }}">
                             <button type="submit" class="{{ $store === $currentStore ? 'on' : '' }}">
-                                📍 {{ $store }}
+                                <x-ui.icon name="pin" size="16" /> {{ $store }}
                             </button>
                         </form>
                     @endforeach
@@ -27,20 +27,20 @@
             </details>
 
             <form class="search" method="GET" action="{{ route('products.index') }}" role="search">
-                <span aria-hidden="true">🔍</span>
+                <x-ui.icon name="search" size="19" />
                 <input type="search" name="q" value="{{ request('q') }}"
                        placeholder="Cari semen, cat, keramik…" aria-label="Cari produk" autocomplete="off">
                 <button class="go" type="submit">Cari</button>
             </form>
 
             <a class="icon-btn" href="{{ route('wishlist.index') }}" aria-label="Wishlist">
-                ♡
+                <x-ui.icon name="heart" />
                 @if ($wishlistCount > 0)
                     <span class="badge">{{ $wishlistCount }}</span>
                 @endif
             </a>
             <a class="icon-btn" href="{{ route('cart.index') }}" aria-label="Keranjang belanja">
-                🛒
+                <x-ui.icon name="cart" />
                 @if ($cartCount > 0)
                     <span class="badge">{{ $cartCount }}</span>
                 @endif
@@ -60,7 +60,7 @@
 
     <nav class="menu" aria-label="Menu utama">
         <div class="wrap">
-            <a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">⌂ Beranda</a>
+            <a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Beranda</a>
             <a href="{{ route('products.index') }}" class="{{ request()->routeIs('products.*') ? 'active' : '' }}">Kategori</a>
             <a href="{{ route('products.index', ['promo' => 1]) }}">Promo Spesial</a>
             <a href="{{ route('home') }}#brand">Shop by Brand</a>

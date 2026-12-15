@@ -22,7 +22,7 @@
                class="toolbar-date">
         <input type="hidden" name="periode" value="kustom">
         <button class="btn solid" type="submit">Terapkan</button>
-        <a class="btn danger" href="{{ route('admin.reports.sales.export', $query) }}">⬇ Ekspor CSV</a>
+        <a class="btn danger" href="{{ route('admin.reports.sales.export', $query) }}"><x-ui.icon name="download" size="17" /> Ekspor CSV</a>
     </form>
 
     <p class="muted-note mb-18" style="margin-top:0">
@@ -31,12 +31,12 @@
     </p>
 
     <div class="stat-grid">
-        <x-admin.stat-card icon="💰" label="Pendapatan" :value="\App\Support\Money::format($summary['revenue'])" />
-        <x-admin.stat-card icon="🧾" label="Pesanan" :value="number_format($summary['orders'], 0, ',', '.')"
+        <x-admin.stat-card icon="wallet" label="Pendapatan" :value="\App\Support\Money::format($summary['revenue'])" />
+        <x-admin.stat-card icon="receipt" label="Pesanan" :value="number_format($summary['orders'], 0, ',', '.')"
                            :hint="$summary['cancelled'].' dibatalkan'" />
-        <x-admin.stat-card icon="📦" label="Item Terjual" :value="number_format($summary['items'], 0, ',', '.')" />
-        <x-admin.stat-card icon="🛒" label="Rata-rata per Pesanan" :value="\App\Support\Money::format($summary['average'])" />
-        <x-admin.stat-card icon="🚚" label="Ongkir Terkumpul" :value="\App\Support\Money::format($summary['shipping'])" />
+        <x-admin.stat-card icon="package" label="Item Terjual" :value="number_format($summary['items'], 0, ',', '.')" />
+        <x-admin.stat-card icon="cart" label="Rata-rata per Pesanan" :value="\App\Support\Money::format($summary['average'])" />
+        <x-admin.stat-card icon="truck" label="Ongkir Terkumpul" :value="\App\Support\Money::format($summary['shipping'])" />
     </div>
 
     <div class="panel mb-22">

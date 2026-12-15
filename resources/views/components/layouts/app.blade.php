@@ -30,6 +30,7 @@
     <x-store.footer :categories="$navCategories" />
     <x-store.bottom-nav :cart-count="$cartCount" />
 
+    <x-ui.confirm-dialog />
     <div class="toast" id="toast" role="status" aria-live="polite"
          data-toast="{{ session('success') ?? session('error') ?? '' }}"></div>
 

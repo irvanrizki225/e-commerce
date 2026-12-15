@@ -129,10 +129,47 @@
     });
   });
 
-  /* ---------- Konfirmasi sebelum submit (mis. hapus dari keranjang) ---------- */
+  /* ---------- Konfirmasi sebelum submit (dialog kustom, mis. hapus) ---------- */
+  var confirmDialog = document.querySelector('#confirmDialog');
+  var pendingForm = null;
+  function closeConfirm() {
+    if (!confirmDialog) return;
+    confirmDialog.classList.remove('on');
+    confirmDialog.hidden = true;
+    pendingForm = null;
+  }
+  if (confirmDialog) {
+    confirmDialog.querySelector('[data-confirm-cancel]').addEventListener('click', closeConfirm);
+    confirmDialog.querySelector('[data-confirm-ok]').addEventListener('click', function () {
+      var form = pendingForm;
+      closeConfirm();
+      if (form) { form.dataset.confirmed = '1'; form.requestSubmit(); }
+    });
+    confirmDialog.addEventListener('click', function (e) { if (e.target === confirmDialog) closeConfirm(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeConfirm(); });
+  }
   document.querySelectorAll('form[data-confirm]').forEach(function (form) {
     form.addEventListener('submit', function (event) {
-      if (!window.confirm(form.dataset.confirm)) event.preventDefault();
+      if (form.dataset.confirmed === '1') return;
+      event.preventDefault();
+      if (!confirmDialog) { if (window.confirm(form.dataset.confirm)) { form.dataset.confirmed = '1'; form.requestSubmit(); } return; }
+      pendingForm = form;
+      confirmDialog.querySelector('#confirmMessage').textContent = form.dataset.confirm;
+      confirmDialog.hidden = false;
+      confirmDialog.classList.add('on');
+      confirmDialog.querySelector('[data-confirm-cancel]').focus();
+    });
+  });
+
+  /* ---------- Status memuat pada tombol submit ---------- */
+  document.querySelectorAll('form').forEach(function (form) {
+    form.addEventListener('submit', function (event) {
+      if (event.defaultPrevented) return;
+      var btn = form.querySelector('button[type="submit"]:not([disabled])');
+      if (btn && !form.hasAttribute('data-auto-submit')) {
+        btn.classList.add('is-loading');
+        btn.setAttribute('aria-busy', 'true');
+      }
     });
   });
 
