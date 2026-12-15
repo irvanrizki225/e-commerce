@@ -1,0 +1,198 @@
+{
+  "categories": [
+    {
+      "name": "Elektronik",
+      "slug": "elektronik",
+      "image": "images/categories/elektronik.jpg",
+      "note": "AC, kulkas & TV"
+    },
+    {
+      "name": "Kamar Mandi",
+      "slug": "kamar-mandi",
+      "image": "images/categories/kamar-mandi.jpg",
+      "note": "Sanitary & shower"
+    },
+    {
+      "name": "Bahan Bangunan",
+      "slug": "bahan-bangunan",
+      "image": "images/categories/bahan-bangunan.jpg",
+      "note": "Semen, cat & pasir"
+    },
+    {
+      "name": "Pintu & Jendela",
+      "slug": "pintu-jendela",
+      "image": "images/categories/pintu-jendela.jpg",
+      "note": "Pintu kayu & UPVC"
+    },
+    {
+      "name": "Listrik & Lampu",
+      "slug": "listrik-lampu",
+      "image": "images/categories/listrik-lampu.jpg",
+      "note": "Lampu & kabel"
+    },
+    {
+      "name": "Lantai & Dinding",
+      "slug": "lantai-dinding",
+      "image": "images/categories/lantai-dinding.jpg",
+      "note": "Keramik & granit"
+    },
+    {
+      "name": "Dapur",
+      "slug": "dapur",
+      "image": "images/categories/dapur.jpg",
+      "note": "Sink & kompor"
+    },
+    {
+      "name": "Perkakas",
+      "slug": "perkakas",
+      "image": "images/categories/perkakas.jpg",
+      "note": "Bor & alat tukang"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Semen Portland Komposit 40 Kg",
+      "slug": "semen-portland-komposit-40-kg",
+      "category": "Bahan Bangunan",
+      "price": 58500,
+      "old_price": 72000,
+      "rating": 4.9,
+      "sold": 12500,
+      "image": "images/products/semen-portland-komposit-40-kg.jpg",
+      "description": "Semen serbaguna untuk pasangan bata, plesteran, dan beton ringan. Kuat tekan tinggi dan cepat kering."
+    },
+    {
+      "id": 2,
+      "name": "Cat Tembok Interior Premium 5 Liter Putih",
+      "slug": "cat-tembok-interior-premium-5-liter-putih",
+      "category": "Bahan Bangunan",
+      "price": 189000,
+      "old_price": 265000,
+      "rating": 4.8,
+      "sold": 8300,
+      "image": "images/products/cat-tembok-interior-premium-5-liter-putih.jpg",
+      "description": "Daya tutup tinggi, rendah bau, dan anti jamur. Cukup untuk ±40 m² dua lapis pengecatan."
+    },
+    {
+      "id": 3,
+      "name": "Keramik Lantai 40x40 Motif Marmer (per Dus)",
+      "slug": "keramik-lantai-40x40-motif-marmer-per-dus",
+      "category": "Lantai & Dinding",
+      "price": 68500,
+      "old_price": 95000,
+      "rating": 4.7,
+      "sold": 15200,
+      "image": "images/products/keramik-lantai-40x40-motif-marmer-per-dus.jpg",
+      "description": "Keramik lantai glossy motif marmer, isi 6 keping per dus (±0,96 m²). Cocok untuk ruang tamu dan kamar."
+    },
+    {
+      "id": 4,
+      "name": "Bor Cordless 20V Brushless + 2 Baterai",
+      "slug": "bor-cordless-20v-brushless-2-baterai",
+      "category": "Perkakas",
+      "price": 749000,
+      "old_price": 1199000,
+      "rating": 4.9,
+      "sold": 4100,
+      "image": "images/products/bor-cordless-20v-brushless-2-baterai.jpg",
+      "description": "Motor brushless, torsi 60 Nm, 2 baterai lithium dan koper penyimpanan. Garansi servis 1 tahun."
+    },
+    {
+      "id": 5,
+      "name": "Keran Wastafel Chrome Single Lever",
+      "slug": "keran-wastafel-chrome-single-lever",
+      "category": "Kamar Mandi",
+      "price": 259000,
+      "old_price": 425000,
+      "rating": 4.8,
+      "sold": 2600,
+      "image": "images/products/keran-wastafel-chrome-single-lever.jpg",
+      "description": "Body kuningan berlapis chrome anti karat, cartridge keramik awet dan tidak bocor."
+    },
+    {
+      "id": 6,
+      "name": "Shower Head Rainfall + Hand Shower Set",
+      "slug": "shower-head-rainfall-hand-shower-set",
+      "category": "Kamar Mandi",
+      "price": 389000,
+      "old_price": 620000,
+      "rating": 4.7,
+      "sold": 1900,
+      "image": "images/products/shower-head-rainfall-hand-shower-set.jpg",
+      "description": "Pancuran hujan lebar dengan 3 mode semprotan dan selang stainless 1,5 meter."
+    },
+    {
+      "id": 7,
+      "name": "Kloset Duduk Satu Bagian + Kabinet Atas",
+      "slug": "kloset-duduk-satu-bagian-kabinet-atas",
+      "category": "Kamar Mandi",
+      "price": 2899000,
+      "old_price": 4599000,
+      "rating": 5.0,
+      "sold": 640,
+      "image": "images/products/kloset-duduk-satu-bagian-kabinet-atas.jpg",
+      "description": "Sistem siphonic dual flush 3/6 liter, dudukan soft-close, plus kabinet penyimpanan di atas kloset."
+    },
+    {
+      "id": 8,
+      "name": "Lampu Gantung Minimalis Putih Ø35 cm",
+      "slug": "lampu-gantung-minimalis-putih-35-cm",
+      "category": "Listrik & Lampu",
+      "price": 329000,
+      "old_price": 520000,
+      "rating": 4.8,
+      "sold": 980,
+      "image": "images/products/lampu-gantung-minimalis-putih-35-cm.jpg",
+      "description": "Kap aluminium finishing matte, fitting E27, cocok untuk ruang makan dan dapur modern."
+    },
+    {
+      "id": 9,
+      "name": "AC Split Inverter 1 PK Low Watt",
+      "slug": "ac-split-inverter-1-pk-low-watt",
+      "category": "Elektronik",
+      "price": 4199000,
+      "old_price": 5499000,
+      "rating": 4.9,
+      "sold": 720,
+      "image": "images/products/ac-split-inverter-1-pk-low-watt.jpg",
+      "description": "Teknologi inverter hemat listrik hingga 60%, filter anti bakteri, gratis instalasi standar."
+    },
+    {
+      "id": 10,
+      "name": "Water Heater Listrik 30 Liter Digital",
+      "slug": "water-heater-listrik-30-liter-digital",
+      "category": "Elektronik",
+      "price": 2149000,
+      "old_price": 2999000,
+      "rating": 4.8,
+      "sold": 540,
+      "image": "images/products/water-heater-listrik-30-liter-digital.jpg",
+      "description": "Tangki enamel anti karat, display suhu digital, dan pengaman ELCB anti setrum."
+    },
+    {
+      "id": 11,
+      "name": "Kitchen Sink Stainless 1 Lubang + Keran",
+      "slug": "kitchen-sink-stainless-1-lubang-keran",
+      "category": "Dapur",
+      "price": 879000,
+      "old_price": 1350000,
+      "rating": 4.7,
+      "sold": 1130,
+      "image": "images/products/kitchen-sink-stainless-1-lubang-keran.jpg",
+      "description": "Stainless 304 tebal 0,8 mm dengan sayap peniris dan keran angsa fleksibel."
+    },
+    {
+      "id": 12,
+      "name": "Pintu Kayu Solid Minimalis 80x210 cm",
+      "slug": "pintu-kayu-solid-minimalis-80x210-cm",
+      "category": "Pintu & Jendela",
+      "price": 1450000,
+      "old_price": 1980000,
+      "rating": 4.9,
+      "sold": 310,
+      "image": "images/products/pintu-kayu-solid-minimalis-80x210-cm.jpg",
+      "description": "Kayu solid oven kering, finishing melamin doff, sudah termasuk engsel dan handle."
+    }
+  ]
+}
